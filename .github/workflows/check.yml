@@ -1,0 +1,14 @@
+name: Verify public Pages HTTPS
+on:
+  push:
+    branches: [checks/pages-https]
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check TLS trust, hostname and portfolio response
+        run: |
+          curl --fail --show-error --silent --write-out 'HTTP %{response_code} TLS verification %{ssl_verify_result}\n' https://bmavi13.github.io/ -o page.html
+          grep -F '<title>Bhavkirat Mavi' page.html
+          openssl s_client -connect bmavi13.github.io:443 -servername bmavi13.github.io -verify_hostname bmavi13.github.io -verify_return_error </dev/null | openssl x509 -noout -issuer -dates -ext subjectAltName
