@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" fill="none" stroke="#234a73" stroke-width="1" stroke-linejoin="round">
+  <title>Building systems illustration</title>
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d7e7f5"/><stop offset="1" stop-color="#aac6df"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 24V0H24" stroke-width=".7" opacity=".28"/>
+    </pattern>
+  </defs>
+  <path fill="url(#field)" stroke="none" d="M0 0H360V210H0Z"/>
+  <path fill="url(#grid)" stroke="none" opacity=".56" d="M0 0H360V210H0Z"/>
+  <defs>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(28)">
+      <path d="M0 0V5" stroke-width="1.4"/>
+    </pattern>
+    <g id="level" stroke-width="1.15">
+      <path d="M-116 0 15 -57 116 -9 -15 54Z" fill="#eef6ff"/>
+      <path d="M-116 0 15 -57 116 -9 -15 54Z" fill="url(#hatch)" opacity=".35"/>
+      <path d="M-116 0V7L-15 61V54Z" fill="#7c9fbf"/>
+      <path d="M-15 54V61L116 0V-9Z" fill="#bed6ed"/>
+      <path d="M-15 61V53M15 -56V-37L-84 8M15 -37 94 1M39 -25 -63 20M-17 -22 64 16" opacity=".7"/>
+    </g>
+    <g id="frame">
+      <path d="M-105 0V54M-18 45V99M98 -4V53M-62 23V77M40 19V73M-105 2 -18 48 98 -5" stroke-width="3.4" stroke="#17446c"/>
+      <path d="M-104 1V54M-17 45V99M99 -4V53M-61 23V77M41 19V73" stroke-width="1.3" stroke="white"/>
+      <path d="M-105 16 -18 62 98 9M-105 21 -18 67 98 14M-105 42 -18 88 98 35"/>
+      <path d="M-98 4V44M-86 11V51M-74 17V58M-50 30V71M-38 36V77M-26 42V84M-6 40V82M9 34V76M24 27V69M55 12V54M70 6V48M85 0V42" stroke-width=".78"/>
+    </g>
+  </defs>
+  <g transform="translate(180 78) scale(.92)">
+    <path d="M-160 76 82 -34 M-173 -32 59 94 M-115 -42V147 M116 -51V133 M-15 -51V160 M-168 118 127 -11M124 135 -60 37M-168 80 129 -61" opacity=".58" stroke-dasharray="10 4 2 4"/>
+    <use href="#level" y="84"/>
+    <use href="#frame" y="35"/>
+    <use href="#level" y="30"/>
+    <use href="#frame" y="-19"/>
+    <use href="#level" y="-24"/>
+    <path d="M-72 -20 -10 12 64 -23 1 -52Z" fill="#eff6ff"/>
+    <path d="M-72 -20V-33L1 -65V-52ZM-72 -33 -10 -1 64 -36 1 -65Z" fill="#cde1f3"/>
+    <path d="M-72 -33 -10 -1V12L-72 -20Z" fill="#8fb1d3"/>
+    <path d="M-10 -1 64 -36V-23L-10 12Z" fill="#b3d1eb"/>
+    <path d="M-58 -32 -11 -7 53 -36 1 -59ZM-39 -40 6 -16M-17 -50 26 -26M-58 -23 -11 1 53 -28" stroke-width=".85"/>
+  </g>
+  <path d="M16 20h8m-4 -4v8M336 190h8m-4 -4v8" stroke-width="1.2" opacity=".8"/>
+</svg>

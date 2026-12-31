@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" fill="none" stroke="#bad5ee" stroke-width="1" stroke-linejoin="round">
+  <title>Turbomachinery illustration</title>
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#254a6d"/><stop offset="1" stop-color="#0b1f3c"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 24V0H24" stroke-width=".7" opacity=".28"/>
+    </pattern>
+  </defs>
+  <path fill="url(#field)" stroke="none" d="M0 0H360V210H0Z"/>
+  <path fill="url(#grid)" stroke="none" opacity=".56" d="M0 0H360V210H0Z"/>
+  <defs>
+    <linearGradient id="blade" x1="0" x2=".9" y1="0" y2="1">
+      <stop stop-color="#d9eeff"/><stop offset=".52" stop-color="#739bc2"/><stop offset="1" stop-color="#234876"/>
+    </linearGradient>
+    <radialGradient id="hub" cx=".3" cy=".25" r=".76">
+      <stop stop-color="#cee6fe"/><stop offset=".35" stop-color="#7da3c7"/><stop offset=".8" stop-color="#34587c"/><stop offset="1" stop-color="#1c3556"/>
+    </radialGradient>
+    <g id="vane">
+      <path d="M-8 -31C-7 -61 -22 -69 -39 -86Q-20 -94 -8 -94C3 -81 12 -49 4 -31Z" stroke-width="1.15" fill="url(#blade)"/>
+      <path d="M-8 -31C-6 -62 -18 -74 -33 -88M-5 -31C-3 -66 -12 -74 -26 -91M-1 -31C2 -63 -7 -78 -17 -93" stroke-width=".9" stroke="#3c6085"/>
+    </g>
+  </defs>
+  <g transform="translate(180 112) rotate(-12)">
+    <circle r="125" stroke-dasharray="8 6 2 6" opacity=".7"/>
+    <circle r="116" stroke-width=".85"/>
+    <circle r="109" stroke-width="8" stroke-dasharray=".8 5.427"/>
+    <circle r="103" fill="#0e2844" stroke-width="1.8"/>
+    <circle r="98"/>
+    <circle r="94" stroke-width=".8"/>
+    <use href="#vane" transform="rotate(0)"/>
+    <use href="#vane" transform="rotate(18)"/>
+    <use href="#vane" transform="rotate(36)"/>
+    <use href="#vane" transform="rotate(54)"/>
+    <use href="#vane" transform="rotate(72)"/>
+    <use href="#vane" transform="rotate(90)"/>
+    <use href="#vane" transform="rotate(108)"/>
+    <use href="#vane" transform="rotate(126)"/>
+    <use href="#vane" transform="rotate(144)"/>
+    <use href="#vane" transform="rotate(162)"/>
+    <use href="#vane" transform="rotate(180)"/>
+    <use href="#vane" transform="rotate(198)"/>
+    <use href="#vane" transform="rotate(216)"/>
+    <use href="#vane" transform="rotate(234)"/>
+    <use href="#vane" transform="rotate(252)"/>
+    <use href="#vane" transform="rotate(270)"/>
+    <use href="#vane" transform="rotate(288)"/>
+    <use href="#vane" transform="rotate(306)"/>
+    <use href="#vane" transform="rotate(324)"/>
+    <use href="#vane" transform="rotate(342)"/>
+    <circle r="35" fill="#163154" stroke-width="1.4"/>
+    <circle r="31" stroke-width="3" stroke-dasharray="2.8 9.375"/>
+    <circle r="26" fill="url(#hub)" stroke-width="1.7"/>
+    <circle r="22" stroke-width=".75"/>
+    <path d="M-146 0H146M0 -146V146" stroke-dasharray="8 4 2 4" opacity=".68"/>
+    <circle r="4"/>
+  </g>
+  <path d="M54 35h253M54 190h253M56 12v190M305 12v190" stroke-width=".7" stroke-dasharray="8 4" opacity=".65"/>
+  <path d="M16 20h8m-4 -4v8M336 190h8m-4 -4v8" stroke-width="1.2" opacity=".8"/>
+</svg>
