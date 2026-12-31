@@ -36,6 +36,8 @@ Keep page links and asset paths relative. Use `assets/…` on the homepage, `../
 
 The SVG graphics are decorative engineering concepts. They do not document project hardware, building plans, simulations, or test results. Keep them separate from project evidence.
 
+The [Brayton study](projects/brayton-cycle.html) and [BCIT capstone](projects/bcit-capstone.html) include expandable figures. To extend either gallery, duplicate a `<figure>` inside `.figure-list`. Update both the link and image paths, pixel dimensions, accessible label, alt text, caption, and source. The full-size link works without JavaScript. Keep the source reports and complete drawings out of the public repository.
+
 1. Remove sensitive details and location metadata from any image. Check publication rights and sponsor approval. Resize or compress the file, then put it in a folder such as `assets/images/thermoquant/`.
 2. In the case study, find the `case-figure` comment. Replace it with the following markup for each image, using the actual file, pixel dimensions, descriptive alt text, and caption.
 

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Advanced Brayton Cycle Analysis | Bhavkirat Mavi</title>
-  <meta name="description" content="A parametric study of the relationship between operating conditions and gas turbine cycle performance.">
+  <meta name="description" content="Parametric analysis of a two-stage gas turbine cycle with intercooling, reheat, and regeneration.">
   <meta name="author" content="Bhavkirat Mavi">
   <link rel="canonical" href="https://bmavi13.github.io/projects/brayton-cycle.html">
   <meta property="og:title" content="Advanced Brayton Cycle Analysis | Bhavkirat Mavi">
   <meta property="og:type" content="website">
-  <meta property="og:description" content="A parametric study of the relationship between operating conditions and gas turbine cycle performance.">
+  <meta property="og:description" content="Parametric analysis of a two-stage gas turbine cycle with intercooling, reheat, and regeneration.">
   <meta property="og:url" content="https://bmavi13.github.io/projects/brayton-cycle.html">
   <meta property="og:locale" content="en_CA">
   <meta property="og:image" content="https://bmavi13.github.io/assets/graphics/portfolio.png">
@@ -59,7 +59,8 @@
             <p class="eyebrow">Thermodynamics</p>
           </div>
           <h1>Advanced Brayton Cycle Analysis</h1>
-          <p class="intro-text">A parametric study of the relationship between operating conditions and gas turbine cycle performance.</p>
+          <p class="intro-text">Parametric analysis of a two-stage gas turbine cycle with intercooling, reheat, and regeneration.</p>
+          <a class="text-link figures-link" href="#figures">View project figures <span aria-hidden="true">↓</span></a>
         </div>
         <figure class="case-art">
           <img src="../assets/graphics/brayton-cycle.svg" width="360" height="210" alt="">
@@ -72,49 +73,93 @@
       <section class="case-row" aria-labelledby="overview">
         <h2 id="overview">Overview</h2>
         <div class="prose">
-          <p>A Brayton cycle uses a compressor and a turbine. The turbine produces work, but the compressor uses some of that work to pressurize incoming air. The difference determines how much work is available outside the cycle.</p>
+          <p>This two-person thermodynamics project at Lakehead University evaluated the performance of an advanced Brayton cycle. The configuration incorporated two compression stages with intercooling, two expansion stages with reheat, and a regenerator to recover energy from the turbine exhaust.</p>
         </div>
       </section>
 
       <section class="case-row" aria-labelledby="objectives">
         <h2 id="objectives">Objectives</h2>
         <div class="prose">
-          <p>Explore how changes in operating conditions affect cycle performance. Two useful measures are the net work the cycle delivers and the fraction of heat input it converts into that work.</p>
+          <p>Quantify the effects of pressure ratio, component efficiency, and regenerator effectiveness on net power output and thermal efficiency. The study also examined the fraction of turbine output required to drive the compressors, known as the back-work ratio.</p>
         </div>
       </section>
 
       <section class="case-row" aria-labelledby="methodology">
         <h2 id="methodology">Methodology</h2>
         <div class="prose">
-          <p>Thermodynamic modelling connects compression, heat addition, and expansion through energy balances. Parametric analysis then asks how the cycle responds to a change in an input. For example, varying the pressure ratio while holding the inlet temperatures fixed can isolate the effect of compression on the cycle.</p>
-          <p class="equation">Net cycle work = Turbine work output − Compressor work input</p>
+          <p>We applied steady-state energy balances and ideal-gas relations to calculate the thermodynamic state at each stage. We checked the calculations by hand, then used a spreadsheet model to compare ideal and non-ideal components, vary regenerator effectiveness, and evaluate air and helium as working fluids.</p>
+          <p class="equation">Net power = Turbine power output − Compressor power input</p>
         </div>
       </section>
 
       <section class="case-row" aria-labelledby="contributions">
         <h2 id="contributions">My contributions</h2>
         <div class="prose">
-          <p>My work centres on modelling the Brayton cycle and using parametric analysis to examine the relationship between operating inputs and cycle performance.</p>
+          <p>I prepared the introduction, documented the sample calculations, and produced the first two data tables. I also prepared and interpreted the three graphs below, which relate compression ratio to net power, thermal efficiency, and back-work ratio. Both team members performed the sample calculations.</p>
         </div>
       </section>
 
-      <!-- When tools can be shared, fill in and uncomment this section.
       <section class="case-row" aria-labelledby="tools">
         <h2 id="tools">Technical tools</h2>
         <div class="prose">
-          <p>List the tools used and what each one contributed.</p>
+          <p>Microsoft Excel for state-point calculations, parametric studies, and performance plots.</p>
         </div>
       </section>
-      -->
 
       <section class="case-row" aria-labelledby="results">
         <h2 id="results">Results</h2>
         <div class="prose">
-          <p>The scope here is the modelling approach. Numerical comparisons and performance curves are not published.</p>
+          <p>Among the ideal cases evaluated, net power reached its highest value of 6,026.59 kW at a compression ratio of 12. In the non-ideal model, net power fell from 1,908.79 kW at a ratio of 3 to 355.88 kW at a ratio of 15. These values represent model predictions.</p>
         </div>
       </section>
 
-      <!-- For approved images, insert a case-figure here using the example in README.md. -->
+      <section class="gallery charts" id="figures" aria-labelledby="figures-title">
+        <h2 id="figures-title">Simulation figures</h2>
+        <p class="source">EMEC 3436 · Group 16 term report, Lakehead University, 2025 · Graphs 1–3, pp. 25–27.</p>
+        <div class="figure-list">
+          <figure>
+            <a class="figure-image" href="../assets/images/brayton/net-work.png" aria-label="Enlarge net power output figure">
+              <img src="../assets/images/brayton/net-work.png" width="1305" height="1620" loading="lazy" alt="Net output in kilowatts for ideal and non-ideal cycles at compression ratios of 3, 6, 9, 12, and 15.">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg>
+            </a>
+            <figcaption>
+              <span>Graph 01</span>
+              <strong>Net power output</strong>
+              Ideal net power peaks at a compression ratio of 12. The non-ideal curve declines across the sampled range.
+            </figcaption>
+          </figure>
+          <figure>
+            <a class="figure-image" href="../assets/images/brayton/efficiency.png" aria-label="Enlarge thermal efficiency figure">
+              <img src="../assets/images/brayton/efficiency.png" width="1365" height="1854" loading="lazy" alt="Thermal efficiency at compression ratios 6, 9, 12, and 15 is 58.29%, 53.16%, 49.15%, and 45.80%, respectively.">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg>
+            </a>
+            <figcaption>
+              <span>Graph 02</span>
+              <strong>Thermal efficiency</strong>
+              Thermal efficiency decreases from 58.29% to 45.80% as the compression ratio increases from 6 to 15.
+            </figcaption>
+          </figure>
+          <figure>
+            <a class="figure-image" href="../assets/images/brayton/back-work.png" aria-label="Enlarge back-work ratio figure">
+              <img src="../assets/images/brayton/back-work.png" width="1353" height="1884" loading="lazy" alt="The five back-work ratios increase from 0.42 to 0.47, 0.51, 0.54, and 0.56.">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></svg>
+            </a>
+            <figcaption>
+              <span>Graph 03</span>
+              <strong>Back-work ratio</strong>
+              The compressor demand rises from 42% to 56% of turbine output across the plotted operating points.
+            </figcaption>
+          </figure>
+        </div>
+        <dialog class="image-viewer" aria-labelledby="viewer-title">
+          <div class="viewer-bar">
+            <h3 id="viewer-title"></h3>
+            <a class="text-link" target="_blank" rel="noopener">Full size ↗</a>
+            <button class="icon-button" type="button" aria-label="Close figure" autofocus>×</button>
+          </div>
+          <div class="viewer-content"></div>
+        </dialog>
+      </section>
 
       <nav class="case-nav" aria-label="Project navigation">
         <a class="text-link" href="../index.html#projects"><svg aria-hidden="true" class="icon left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m7-7-7 7 7 7"/></svg> All projects</a>

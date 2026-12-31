@@ -108,9 +108,32 @@ document.addEventListener('DOMContentLoaded', () => {
   });
   applyTheme();
   setupMenu();
+  setupFigures(document.querySelector(".image-viewer"));
   root.classList.add('js');
   if (document.querySelector('.filters')) {
     setupProjects();
     trackSection();
   }
 });
+
+// The original image links also work without JavaScript or native dialog support.
+function setupFigures(viewer) {
+  if (!viewer?.showModal) return;
+  const content = viewer.querySelector('.viewer-content');
+  for (const link of document.querySelectorAll('.figure-image')) {
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const image = link.querySelector('img').cloneNode();
+      image.loading = 'eager';
+      content.replaceChildren(image);
+      viewer.querySelector('h3').textContent = link.closest('figure').querySelector('strong').textContent;
+      viewer.querySelector('a').href = link.href;
+      viewer.showModal();
+    });
+  }
+  viewer.querySelector('button').addEventListener('click', () => viewer.close());
+  viewer.addEventListener('click', event => {
+    if (event.target === viewer) viewer.close();
+  });
+}
