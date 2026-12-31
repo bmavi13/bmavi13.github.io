@@ -34,7 +34,7 @@ Keep page links and asset paths relative. Use `assets/…` on the homepage, `../
 
 ### Add approved images
 
-The SVG graphics are decorative engineering concepts. They do not document project hardware, building plans, simulations, or test results. Keep them separate from project evidence.
+The Brayton and BCIT homepage cards use adapted report figures over faint concept illustrations. The original graphs and drawing excerpts remain in the case studies. Other illustrations are decorative concepts.
 
 The [Brayton study](projects/brayton-cycle.html) and [BCIT capstone](projects/bcit-capstone.html) include expandable figures. To extend either gallery, duplicate a `<figure>` inside `.figure-list`. Update both the link and image paths, pixel dimensions, accessible label, alt text, caption, and source. The full-size link works without JavaScript. Keep the source reports and complete drawings out of the public repository.
 
@@ -50,7 +50,7 @@ The [Brayton study](projects/brayton-cycle.html) and [BCIT capstone](projects/bc
 </figure>
 ```
 
-3. To change a cover, update both the homepage card and the case study’s `.case-art` image. Keep the current 12:7 ratio for aligned cards. Update the caption if the artwork changes to an actual project image.
+3. To change a cover, edit the homepage card independently of the case study’s `.case-art` image. Keep the current 12:7 ratio for aligned cards. Update the caption if the artwork changes to an actual project image.
 
 ### Add the resume PDF
 

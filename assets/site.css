@@ -276,6 +276,34 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .cover { position: relative; border-radius: 14px 14px 0 0; overflow: hidden; }
 .cover img { width: 100%; }
+
+/* Report figures over the same drafting grid as the concept covers. */
+.report-cover {
+  aspect-ratio: 12 / 7;
+  isolation: isolate;
+  background-image: linear-gradient(var(--line) 1px, transparent 1px),
+                    linear-gradient(90deg, var(--line) 1px, transparent 1px),
+                    linear-gradient(135deg, var(--from), var(--to));
+  background-size: 6.67% 11.43%, 6.67% 11.43%, cover;
+}
+.report-cover::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: .22;
+}
+.power-cover { --line: #94cafa13; --from: #1e4162; --to: #0b1f3c; }
+.power-cover::before {
+  background: url("graphics/brayton-cycle.svg") left 25% center / 125% auto;
+  mix-blend-mode: screen;
+}
+.sump-cover { --line: #17446c13; --from: #e3f0fd; --to: #b2cde8; }
+.sump-cover::before {
+  background: url("graphics/bcit-capstone.svg") left center / 130% auto;
+  mix-blend-mode: multiply;
+  opacity: .14;
+}
 .status {
   display: inline-flex;
   align-items: center;

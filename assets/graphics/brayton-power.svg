@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" fill="none">
+  <title>Net power against compression ratio</title>
+  <desc>Graph 1, page 25 of the Brayton cycle report. Ideal power peaks at 6,026.59 kW at a compression ratio of 12. Non-ideal power decreases across the sampled range.</desc>
+  <defs>
+    <marker id="point" overflow="visible" markerWidth="8" markerHeight="8" refX="4" refY="4" markerUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" transform="translate(4 4) scale(1 2.9) translate(-4 -4)" r="3.3" fill="#fff"/>
+    </marker>
+  </defs>
+  <g font-family="Arial, sans-serif" font-size="13" fill="#f3f8ff">
+    <text x="19" y="26" font-weight="bold">Net power (kW)</text>
+    <path d="M178 21h15" stroke="#ffac6d" stroke-width="3"/>
+    <text x="199" y="26">Ideal</text>
+    <path d="M245 21h15" stroke="#83dcff" stroke-width="3"/>
+    <text x="266" y="26">Non-ideal</text>
+  </g>
+  <path stroke="#afd2ef" opacity=".34" d="M55 56.04H336M55 93.36H336M55 130.68H336M55 168H336M60 40V168M128 40V168M196 40V168M264 40V168M332 40V168"/>
+  <g fill="#daeafb" font-family="Arial, sans-serif" font-size="12.5">
+    <g text-anchor="end">
+      <text x="46" y="60">6,000</text>
+      <text x="46" y="97">4,000</text>
+      <text x="46" y="135">2,000</text>
+      <text x="46" y="172">0</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="60" y="185">3</text>
+      <text x="128" y="185">6</text>
+      <text x="196" y="185">9</text>
+      <text x="264" y="185">12</text>
+      <text x="332" y="185">15</text>
+      <text x="196" y="202">Compression ratio</text>
+    </g>
+  </g>
+  <!-- Original PDF paths in page coordinates. Scale both series to the same axes. -->
+  <g transform="translate(60 168) scale(.99154 .34236) translate(-182.04 -549.84)" stroke-width="2.8" stroke-linejoin="round" marker-start="url(#point)" marker-mid="url(#point)" marker-end="url(#point)">
+    <path stroke="#ffac6d" vector-effect="non-scaling-stroke" d="M182.04 316.92L250.56 242.88 319.08 224.04 387.72 221.4 456.36 225.48"/>
+    <path stroke="#83dcff" vector-effect="non-scaling-stroke" d="M182.04 445.92L250.56 447.84 319.08 472.92 387.72 501.72 456.36 530.52"/>
+  </g>
+</svg>
