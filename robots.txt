@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://bhavkirat-mavi.github.io/bmavi13.github.io/sitemap.xml
+Sitemap: https://bhavkirat-mavi.github.io/sitemap.xml

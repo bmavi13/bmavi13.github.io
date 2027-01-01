@@ -1,6 +1,6 @@
 # Compression ratio and net power
 
-The [advanced Brayton cycle study](https://bhavkirat-mavi.github.io/bmavi13.github.io/projects/brayton-cycle.html) compared a two-stage cycle with ideal components against a model with compressor and turbine losses. Both configurations included intercooling, reheat, and regeneration.
+The [advanced Brayton cycle study](https://bhavkirat-mavi.github.io/projects/brayton-cycle.html) compared a two-stage cycle with ideal components against a model with compressor and turbine losses. Both configurations included intercooling, reheat, and regeneration.
 
 ## How the two cases differ
 
