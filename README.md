@@ -1,8 +1,32 @@
-# Bhavkirat Mavi | Mechanical engineering portfolio
+[![Bhavkirat Mavi, Mechanical Engineering, Lakehead University](assets/graphics/github-banner.png)](https://bmavi13.github.io/)
 
-A static portfolio for [bmavi13.github.io](https://bmavi13.github.io/) covering mechanical design, computational modelling, thermal sciences, CFD, and aerospace engineering. GitHub Pages serves the HTML, CSS, JavaScript, fonts, and illustrations directly. There is no build step or backend.
+[**Engineering portfolio**](https://bmavi13.github.io/) · [GitHub profile](https://github.com/bmavi13) · [LinkedIn](https://www.linkedin.com/in/bhavkirat-m/) · [Email](mailto:mavi.bhavkirat@gmail.com)
 
-## Preview locally
+I study mechanical engineering at Lakehead University, with a focus on thermal sciences, computational modelling, and mechanical design. I previously worked as a Mechanical Engineering Intern at Introba. As co-founder and treasurer of Lakehead Rocketry, I contribute to mechanical design and verification planning.
+
+## Featured analysis
+
+In our two-stage Brayton cycle study, the ideal model reached **6,026.59 kW** at a compression ratio of 12. With compressor and turbine losses included, the highest net power was **1,908.79 kW** at a ratio of 3. These are the highest values among the five ratios we tested.
+
+[Explore the analysis](analysis/brayton/) · [View the data](analysis/brayton/net-power.csv) · [Python comparison](analysis/brayton/compare.py)
+
+## Engineering projects
+
+| Project | Engineering work |
+| --- | --- |
+| [Advanced Brayton Cycle](https://bmavi13.github.io/projects/brayton-cycle.html#figures) | Excel simulation of a gas turbine cycle with intercooling, reheat, and regeneration. I prepared and interpreted the net power, thermal efficiency, and back-work ratio plots. |
+| [BCIT Capstone](https://bmavi13.github.io/projects/bcit-capstone.html#figures) | HVAC and plumbing design for a two-storey mixed-use building, sponsored by Straiton Engineering. The drawings cover the sump, water entry equipment, and domestic water heater. |
+| [Lakehead Rocketry](https://bmavi13.github.io/projects/lakehead-rocketry.html) | Mechanical design, component interfaces, and planning for the verification of design requirements. |
+| [ThermoQuant](https://bmavi13.github.io/projects/thermoquant.html) · **In progress** | A Python model of battery cell temperature under varying heat generation and cooling conditions. |
+
+## Portfolio source
+
+The [website](https://bmavi13.github.io/) uses HTML, CSS, and vanilla JavaScript. GitHub Pages serves the files directly. The Python comparison is independent of the website.
+
+<details>
+<summary>Local setup, editing guide, and deployment</summary>
+
+### Preview locally
 
 From the repository root, run the following command and open [localhost:3000](http://localhost:3000/).
 
@@ -78,3 +102,5 @@ Open the link in the local preview, confirm that the PDF downloads, and inspect 
 1. Merge the reviewed site into `main` in `bmavi13/bmavi13.github.io`.
 2. Under **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, select **main** and **/(root)**, and save. Keep `.nojekyll` at the root to serve the files unchanged. Leave the custom domain empty for the default GitHub Pages URL.
 3. Once the Pages deployment succeeds, open [https://bmavi13.github.io/](https://bmavi13.github.io/) and check a case study via its direct URL. Later pushes to the configured source branch will update the site.
+
+</details>
